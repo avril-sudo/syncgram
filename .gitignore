@@ -1,0 +1,17 @@
+# build output
+build/
+DerivedData/
+Payload/
+*.ipa
+*.xcarchive
+*.dSYM/
+Syncgram.xcodeproj/
+SyncgramApp/Info.plist
+
+# local rollback snapshots of the fork
+backup/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
