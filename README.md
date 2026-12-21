@@ -186,9 +186,9 @@ index.html?tab=sync|settings|chats
 
 - ✅ `rebrand.py` и `theme_syncgram.py` прогнаны по форку; проверено: в значениях строк не осталось `Nicegram`, в теме нет старых цветов (`cfab73`, `e96058`, `Nicegram`).
 - ✅ Иконка сгенерирована и установлена во все наборы форка и витрины.
-- ✅ Превью проверено в headless Chrome (Node `--check` чистый, скриншоты в `screenshots/` сняты с реального рендера).
-- ⚠️ Swift-исходники витрины и форк **не компилировались** — на этой машине Windows без Swift/Xcode. Код витрины написан под Swift 5 / iOS 16 и требует сборки на macOS или в GitHub Actions; возможны правки по мелочи при первой сборке.
-- ⚠️ Полный форк требует macOS 27 / Xcode 27.1 / Bazel 9.2.0 и приватных секретов — вне этой среды не собирался.
+- ✅ Превью проверено в headless Chrome: `node --check` чистый, сценарии (поиск, папки, чат, отправка + авто-ответ, тосты с автоскрытием и лимитом 3, смена акцента, тумблеры, `Ping all`, count-up) прогнаны через CDP, скриншоты в `screenshots/` сняты с реального рендера.
+- ✅ **`Syncgram.ipa` собран** в GitHub Actions на `macos-latest` (run [`50901643625`](https://github.com/avril-sudo/syncgram/actions/runs/50901643625), все шаги зелёные): XcodeGen → Xcode Release `iphoneos` (unsigned) → артефакт `Syncgram-unsigned-ipa`. Готовая сборка — в разделе [Releases](https://github.com/avril-sudo/syncgram/releases) и локально в `syncgram/Syncgram.ipa`.
+- ⚠️ Форк Telegram-iOS **не компилировался**: нужны macOS 27 / Xcode 27.1 / Bazel 9.2.0, приватные секреты и сабмодуль `packages/nicegram-assistant-ios` (приватный Bitbucket, в этой копии пуст). Изменения в нём — текстовые (бренд, конфиги, тема, иконки), не проверенные сборкой.
 
 ## Структура
 
